@@ -1,13 +1,8 @@
-# Arduino/Embedded Systems
-*.ino
+# Build output
+build/
 *.hex
 *.elf
 *.bin
-upload.log
-
-# Build files
-build/
-dist/
 
 # IDE
 .idea/
